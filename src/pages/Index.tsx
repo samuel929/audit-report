@@ -37,7 +37,7 @@ const Index = () => {
 
       // 2. Call the Next.js Backend (which calls Gemini)
       // Replace with your actual deployed Vercel Backend URL
-      const response = await fetch("http://localhost:3000/api/ai/audit", {
+      const response = await fetch("https://backend-audit-report.vercel.app/api/ai/audit", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ url: submittedUrl, goal: selectedGoal }),
